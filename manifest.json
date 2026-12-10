@@ -1,0 +1,28 @@
+{
+    "manifest_version": 3,
+    "name": "Dependabot Counter",
+    "version": "0.1.0",
+    "description": "Minimalist PR and Dependabot alert counters on GitHub's repositories tab.",
+    "permissions": [
+        "storage",
+        "tabs"
+    ],
+    "host_permissions": [
+        "https://github.com/*",
+        "https://api.github.com/*"
+    ],
+    "action": {
+        "default_popup": "popup.html"
+    },
+    "content_scripts": [
+        {
+            "matches": [
+                "https://github.com/*"
+            ],
+            "js": [
+                "dist/content.js"
+            ],
+            "run_at": "document_idle"
+        }
+    ]
+}
