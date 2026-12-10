@@ -2,6 +2,8 @@
 
 A minimalist Manifest V3 Chrome extension written in TypeScript that injects inline SVG counters for open pull requests and open Dependabot alerts below repository visibility labels on GitHub's `?tab=repositories` view.
 
+![image](./public/Screenshot_20261210_125812.png)
+
 ## Features
 
 - **Inline Repository Metrics:** Displays counts for:
