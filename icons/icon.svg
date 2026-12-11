@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" fill="none">
+  <!-- Background rounded square -->
+  <rect x="4" y="4" width="120" height="120" rx="26" fill="#161b22" stroke="#30363d" stroke-width="2"/>
+
+  <!-- Pull Request icon (left side, #c9d1d9) -->
+  <!-- Left vertical stem -->
+  <line x1="34" y1="45" x2="34" y2="83" stroke="#c9d1d9" stroke-width="5.5" stroke-linecap="round"/>
+  <!-- Merge curve from bottom-right node pointing left to top-left node -->
+  <path d="M 60 83 L 60 53 C 60 44 55 39 46 39 L 44 39" stroke="#c9d1d9" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Left-pointing arrowhead -->
+  <path d="M 50 32 L 43 39 L 50 46" stroke="#c9d1d9" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Top-left node -->
+  <circle cx="34" cy="39" r="6" fill="#161b22" stroke="#c9d1d9" stroke-width="5"/>
+  <!-- Bottom-left node -->
+  <circle cx="34" cy="89" r="6" fill="#161b22" stroke="#c9d1d9" stroke-width="5"/>
+  <!-- Bottom-right node -->
+  <circle cx="60" cy="89" r="6" fill="#161b22" stroke="#c9d1d9" stroke-width="5"/>
+
+  <!-- Dependabot / Security Shield icon (right side, #58a6ff) -->
+  <path d="M 88 45 L 104 51.5 L 104 65 C 104 76.5 97 85 88 89.5 C 79 85 72 76.5 72 65 L 72 51.5 Z" fill="#161b22" stroke="#58a6ff" stroke-width="5" stroke-linejoin="round"/>
+  <!-- Exclamation mark inside shield -->
+  <line x1="88" y1="57" x2="88" y2="69" stroke="#58a6ff" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="88" cy="77" r="2.75" fill="#58a6ff"/>
+</svg>

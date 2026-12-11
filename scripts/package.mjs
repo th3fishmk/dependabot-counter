@@ -1,6 +1,6 @@
+import { execSync } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
-import { execSync } from 'node:child_process';
 
 const root = process.cwd();
 const manifest = JSON.parse(
@@ -17,10 +17,8 @@ const stagingDir = path.join(releaseDir, 'dependabot-counter');
 const zipName = `dependabot-counter-v${version}.zip`;
 const zipPath = path.join(releaseDir, zipName);
 
-// 1. Compile TypeScript
 execSync('pnpm exec tsc', { stdio: 'inherit' });
 
-// 2. Clean & stage runtime files only
 fs.rmSync(stagingDir, { recursive: true, force: true });
 fs.mkdirSync(stagingDir, { recursive: true });
 fs.rmSync(zipPath, { force: true });
@@ -37,7 +35,6 @@ if (fs.existsSync(iconsDir)) {
     fs.cpSync(iconsDir, path.join(stagingDir, 'icons'), { recursive: true });
 }
 
-// 3. Create .zip archive
 if (process.platform === 'win32') {
     execSync(
         `powershell -NoProfile -Command "Compress-Archive -Path '${stagingDir}\\*' -DestinationPath '${zipPath}' -Force"`,
@@ -49,6 +46,5 @@ if (process.platform === 'win32') {
     });
 }
 
-// 4. Remove temporary staging folder
 fs.rmSync(stagingDir, { recursive: true, force: true });
 console.log(`Packaged: ${zipPath}`);

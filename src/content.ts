@@ -119,17 +119,11 @@ function renderCounterBadge(
             title: `Open pull requests: ${pr}`,
             color: '#8b949e',
             paths: [
-                // Left vertical stem connecting top-left and bottom-left nodes
                 'M3.5 5.25v5.5',
-                // Right line curving up from bottom-right node and pointing left into top-left
                 'M12.5 10.75V6.5a2.5 2.5 0 0 0-2.5-2.5H7.25',
-                // Left-pointing arrowhead
                 'M9 2.25L7 4l2 1.75',
-                // Top-left circle node
                 'M3.5 2a1.625 1.625 0 1 0 0 3.25A1.625 1.625 0 0 0 3.5 2z',
-                // Bottom-left circle node
                 'M3.5 10.75a1.625 1.625 0 1 0 0 3.25 1.625 1.625 0 0 0 0-3.25z',
-                // Bottom-right circle node
                 'M12.5 10.75a1.625 1.625 0 1 0 0 3.25 1.625 1.625 0 0 0 0-3.25z',
             ],
         },
@@ -208,7 +202,6 @@ function findVisibilityAnchor(repoLink: HTMLAnchorElement): Element {
                 text === 'Private' ||
                 text === 'Archived'
             ) {
-                // Prefer the direct pill/badge element itself rather than a large wrapper
                 if (el.children.length === 0) {
                     return el;
                 }
